@@ -24,12 +24,14 @@
 
 3. Technology Stack
 
-4. System Architecture
+4. AI-Assisted Development
 
-5. Business Impact
+5. System Architecture
 
-6. Project Roadmap
+6. Business Impact
 
-7. Team
+7. Project Roadmap
 
-8. License
+8. Team
+
+9. License
