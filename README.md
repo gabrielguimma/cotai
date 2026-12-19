@@ -6,9 +6,9 @@
   Technology and digital solutions for Brazil's real estate industry.
 </p>
 
-1. About
+# 1. About
 
-2. Features
+# 2. Features
 
 2.1 Cotaí IPTU (Property Tax)
 
@@ -22,16 +22,16 @@
 
 2.6 Cotaí Property Inspection App
 
-3. Technology Stack
+# 3. Technology Stack
 
-4. AI-Assisted Development
+# 4. AI-Assisted Development
 
-5. System Architecture
+# 5. System Architecture
 
-6. Business Impact
+# 6. Business Impact
 
-7. Project Roadmap
+# 7. Project Roadmap
 
-8. Team
+# 8. Team
 
-9. License
+# 9. License
