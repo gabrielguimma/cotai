@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cotai-contatos.gif" alt="Cotaí" width="700" />
+  <img src="assets/Cotai-Contatos.gif" alt="Cotaí" width="700" />
 </p>
 
 <p align="center">
